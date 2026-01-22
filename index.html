@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Scientific Calculator – Blockly</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Blockly Core -->
+  <script src="https://unpkg.com/blockly/blockly.min.js"></script>
+
+  <!-- Blockly JavaScript Generator (IMPORTANT) -->
+  <script src="https://unpkg.com/blockly/javascript.min.js"></script>
+</head>
+
+<body>
+
+  <header>
+    <h2>🧮 Smart Scientific Calculator (Blockly)</h2>
+  </header>
+
+  <main class="container">
+    <!-- Blockly Workspace -->
+    <div id="blocklyDiv"></div>
+
+    <!-- Right Panel -->
+    <div class="side-panel">
+      <h3>Generated JavaScript</h3>
+      <pre id="codeArea">// Code will appear here</pre>
+
+      <h3>Output</h3>
+      <div id="outputArea">Run the code to see results</div>
+
+      <div class="controls">
+        <button id="generateBtn">Generate Code</button>
+        <button id="runBtn">Run Code</button>
+        <button id="clearBtn">Clear</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Toolbox -->
+  <xml id="toolbox" style="display: none">
+    <category name="Calculator Blocks" colour="230">
+      <block type="input_number"></block>
+      <block type="arithmetic_op"></block>
+      <block type="power_block"></block>
+      <block type="sqrt_block"></block>
+      <block type="percentage_block"></block>
+      <block type="log_result"></block>
+    </category>
+  </xml>
+
+  <script src="script.js"></script>
+</body>
+</html>

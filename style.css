@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+}
+
+header {
+  background: #1e1e2f;
+  color: #fff;
+  padding: 10px 20px;
+}
+
+.container {
+  display: flex;
+  height: calc(100vh - 50px);
+}
+
+#blocklyDiv {
+  width: 70%;
+  height: 100%;
+}
+
+.side-panel {
+  width: 30%;
+  padding: 10px;
+  background: #f4f4f4;
+  overflow-y: auto;
+}
+
+pre {
+  background: #111;
+  color: #0f0;
+  padding: 10px;
+  min-height: 150px;
+  overflow-x: auto;
+}
+
+#outputArea {
+  background: #fff;
+  padding: 10px;
+  min-height: 80px;
+  border: 1px solid #ccc;
+}
+
+.controls {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  cursor: pointer;
+  border: none;
+  background: #1e88e5;
+  color: #fff;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #1565c0;
+}
